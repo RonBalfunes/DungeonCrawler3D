@@ -2,7 +2,6 @@ using UnityEngine;
 
 namespace DungeonCrawler
 {
-    [RequireComponent(typeof(CharacterController))]
     public abstract class CharacterBase : MonoBehaviour, IDamageable
     {
         [SerializeField] protected StatsSystem _stats = new();

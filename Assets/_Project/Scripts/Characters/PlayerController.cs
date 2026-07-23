@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 namespace DungeonCrawler
 {
-    [RequireComponent(typeof(CharacterController))]
+    [RequireComponent(typeof(CharacterController), typeof(Player))]
     public class PlayerController : MonoBehaviour
     {
         [SerializeField] private float _jumpHeight = 1.5f;
