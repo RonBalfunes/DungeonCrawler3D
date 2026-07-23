@@ -8,6 +8,7 @@ namespace DungeonCrawler
         [SerializeField] protected StatsSystem _stats = new();
 
         public bool IsAlive => _stats.IsAlive;
+        public StatsSystem Stats => _stats;
 
         protected virtual void Awake()
         {
